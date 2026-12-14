@@ -1,10 +1,10 @@
 {
-    "version": "4.1.1",
+    "version": "4.3.0",
     "description": "Windows and Linux app to install, organize, and share mods – specialized in Marvel Rivals modding",
     "homepage": "https://github.com/natimerry/repak-rivals",
     "license": "GNU",
-    "url": "https://github.com/natimerry/repak-rivals/releases/download/v4.1.1/repak-gui-x86_64-pc-windows-msvc.zip",
-    "hash": "44bffa379f44dfc8a7678d76fb5d739d14dab5a88655d5b947c5cb3b2ed64ce6",
+    "url": "https://github.com/natimerry/repak-rivals/releases/download/v4.3.0/repak-gui-x86_64-pc-windows-msvc.zip",
+    "hash": "758f6a38b25aedae56853268290ee154754cce609fb25814eeecf1c1b75f7cf6",
     "shortcuts": [
         [
             "repak-gui.exe",
