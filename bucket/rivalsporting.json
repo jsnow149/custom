@@ -1,0 +1,26 @@
+{
+    "version": "1.0.1",
+    "homepage": "Automation of the Marvel Rivals Porting Process",
+    "bin": "RivalsPorting.exe",
+    "shortcuts": [
+        [
+            "RivalsPorting.exe",
+            "Rivals Porting"
+        ]
+    ],
+    "persist": [
+        "userdata",
+        "assets"
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Bmarquez1997/RivalsPorting/releases/download/MR-1.0.1/RivalsPorting.exe#/dl.7z",
+            "hash": "sha256:3d077dadb3e14ea096ea53291e1dfc38318e2c968aa044e3e89e3617ef0a269b"
+        }
+    },
+    "description": "Supercharged modding interface for Marvel Rivals.",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/Bmarquez1997/RivalsPorting/releases/download/MR-$version/RivalsPorting.exe#/dl.7z"
+    }
+}
