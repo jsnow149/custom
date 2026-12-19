@@ -1,10 +1,10 @@
 {
-    "version": "0.9.30",
+    "version": "0.9.31",
     "description": "A desktop image editor faithfully replicating classic Adobe Photoshop with 1:1 native PSD/PSB compatibility.",
     "homepage": "https://github.com/eolix/photosplice",
     "license": "MIT",
-    "url": "https://github.com/eolix/PhotoSplice/releases/download/v0.9.30/photosplice-0.9.30-windows-x64-portable.zip",
-    "hash": "e5e5db5ea7629806bf325cc3f7913f60e9b5337e13d283ec42813b3dea3f3fa0",
+    "url": "https://github.com/eolix/PhotoSplice/releases/download/v0.9.31/photosplice-0.9.31-windows-x64-portable.zip",
+    "hash": "b6c73956656adc4edafad5b1d4ef8497d8938cdda5be0a6af45e82243b47ba1c",
     "persist": "PhotoSpliceData",
     "shortcuts": [
         [
